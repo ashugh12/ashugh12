@@ -1,37 +1,38 @@
 ```text
-    _    ____  _____ _   _ _____ ___  ____  _   _ ____
-   / \  / ___|| | | | | | |_   _/ _ \/ ___| | | | |
-  / _ \ \___ \| |_| | | | | | || | | \___ \ | |_| |
- / ___ \ ___) |  _  | |_| | | || |_| |___) ||  _  |
-/_/   \_\____/|_| |_|_____| |_| \___/|____/ |_| |_|
+    _     ____   _   _  _   _  _____   ___   ____   _   _
+   / \   / ___| | | | || | | ||_   _| / _ \ / ___| | | | |
+  / _ \  \___ \ | |_| || | | |  | |  | | | |\___ \ | |_| |
+ / ___ \  ___) ||  _  || |_| |  | |  | |_| | ___) ||  _  |
+/_/   \_\|____/ |_| |_| \___/   |_|   \___/ |____/ |_| |_|
+
+  ASHUTOSH MISHRA  //  AGENTIC AI ENGINEER
+  Multi-agent systems in Python and TypeScript.
+
+== WHAT I BUILD ==========================================
+
+  > LangGraph orchestration
+  > MCP servers and tooling
+  > A2A integrations
+  > RAG pipelines
+
+== PROJECTS ==============================================
+
+  einvoice-mcp-bench
+  |-- Benchmark for e-invoice MCP servers
+  |-- Scores each server on XRechnung validation cases
+  `-- Public leaderboard
+
+  ai-invoice-auditor
+  |-- Multi-agent invoice monitoring and auditing
+  `-- RAG retrieval, MCP tool calls, A2A handoffs
+
+== STACK =================================================
+
+  Python | TypeScript | LangGraph | MCP | A2A | RAG
+
+==========================================================
 ```
 
-<h3 align="center">ASHUTOSH MISHRA</h3>
-<p align="center">
-  <code>AGENTIC AI ENGINEER</code> · <code>FULL-STACK ENGINEER</code>
-</p>
+**Projects:** [einvoice-mcp-bench](https://github.com/ashugh12/einvoice-mcp-bench) ([leaderboard](https://ashugh12.github.io/einvoice-mcp-bench/)) · [AI Invoice Auditor](https://github.com/ashugh12/invoice_monitoring_system)
 
-<p align="center">
-  Building intelligent systems with agents, tools & orchestration.
-</p>
-
-<p align="center">
-  <a href="https://github.com/ashugh12">GitHub</a> ·
-  <a href="https://linkedin.com/in/ashutosh-mishra97/">LinkedIn</a> ·
-  <a href="mailto:ashutoshmishra61679@gmail.com">Email</a>
-</p>
-
----
-
-<p align="center">
-  <code>PYTHON</code> · <code>TYPESCRIPT</code> · <code>LANGGRAPH</code> · <code>MCP</code> · <code>A2A</code> · <code>RAG</code>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ashugh12&show_icons=true&theme=github_dark&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashugh12&layout=compact&theme=github_dark&hide_border=true" height="150" />
-</p>
-
-<p align="center">
-  <i>Think. Build. Automate.</i>
-</p>```
+**Contact:** [LinkedIn](https://linkedin.com/in/ashutosh-mishra97/) · [Email](mailto:ashutoshmishra61679@gmail.com)
